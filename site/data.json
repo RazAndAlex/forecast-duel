@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T08:17:15+00:00",
+ "generated_at": "2026-11-29T07:49:59+00:00",
  "models": [
   "kronos",
   "timestral",
@@ -16000,7 +16000,7 @@
    "kind": "stock",
    "exchange": "XETR",
    "currency": "EUR",
-   "last_close": 252.8,
+   "last_close": 252.6,
    "last_date": "2026-11-27",
    "history": [
     [
@@ -16361,7 +16361,7 @@
     ],
     [
      "2026-11-27",
-     252.8
+     252.6
     ]
    ],
    "latest": {
@@ -16557,7 +16557,7 @@
       254.65,
       245.5,
       250.3,
-      252.8
+      252.6
      ],
      "kronos": [
       255.02,
@@ -17991,7 +17991,7 @@
    "kind": "stock",
    "exchange": "XMIL",
    "currency": "EUR",
-   "last_close": 37.15,
+   "last_close": 37.17,
    "last_date": "2026-11-27",
    "history": [
     [
@@ -18352,7 +18352,7 @@
     ],
     [
      "2026-11-27",
-     37.15
+     37.17
     ]
    ],
    "latest": {
@@ -18548,7 +18548,7 @@
       35.93,
       34.2,
       35.76,
-      37.15
+      37.17
      ],
      "kronos": [
       37.21,
@@ -19952,7 +19952,7 @@
      },
      "naive": {
       "n": 24,
-      "mape_pct": 5.98,
+      "mape_pct": 5.99,
       "direction_hit_pct": 37.5
      }
     },
@@ -19982,7 +19982,7 @@
    "kind": "stock",
    "exchange": "XMIL",
    "currency": "EUR",
-   "last_close": 3.578,
+   "last_close": 3.576,
    "last_date": "2026-11-27",
    "history": [
     [
@@ -20343,7 +20343,7 @@
     ],
     [
      "2026-11-27",
-     3.578
+     3.576
     ]
    ],
    "latest": {
@@ -20539,7 +20539,7 @@
       3.125,
       3.237,
       3.523,
-      3.578
+      3.576
      ],
      "kronos": [
       3.219,
@@ -21973,7 +21973,7 @@
    "kind": "stock",
    "exchange": "XMIL",
    "currency": "EUR",
-   "last_close": 375.9,
+   "last_close": 376.65,
    "last_date": "2026-11-27",
    "history": [
     [
@@ -22334,7 +22334,7 @@
     ],
     [
      "2026-11-27",
-     375.9
+     376.65
     ]
    ],
    "latest": {
@@ -22530,7 +22530,7 @@
       361.2,
       365.7,
       373.0,
-      375.9
+      376.65
      ],
      "kronos": [
       369.07,
@@ -23924,12 +23924,12 @@
     "live": {
      "kronos": {
       "n": 24,
-      "mape_pct": 2.07,
+      "mape_pct": 2.08,
       "direction_hit_pct": 62.5
      },
      "timestral": {
       "n": 24,
-      "mape_pct": 1.75,
+      "mape_pct": 1.76,
       "direction_hit_pct": 54.17
      },
      "naive": {
@@ -24633,19 +24633,19 @@
     "id": "every-morning-up",
     "wallet": "0x61234f998ff1a26aafe36125a4c204d30d9c8b33",
     "text": "Buys about 20 Up shares before the open every single market day, whatever NVDA did the day before (39 of 39 days).",
-    "n": 630,
-    "hits": 325,
-    "direction_hit_pct": 51.59,
-    "p": 0.22454436177982492,
+    "n": 629,
+    "hits": 324,
+    "direction_hit_pct": 51.51,
+    "p": 0.23648326824178026,
     "in_sample": {
      "n": 85,
      "hits": 37,
      "direction_hit_pct": 43.53
     },
     "out_of_sample": {
-     "n": 545,
-     "hits": 288,
-     "direction_hit_pct": 52.84
+     "n": 544,
+     "hits": 287,
+     "direction_hit_pct": 52.76
     },
     "days": [
      {
@@ -25014,19 +25014,19 @@
     "id": "bet-against-yesterday",
     "wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
     "text": "Sells Up after a day NVDA rose and buys Up after a day it fell (12 of 15 active days).",
-    "n": 630,
+    "n": 629,
     "hits": 330,
-    "direction_hit_pct": 52.38,
-    "p": 0.12395543654718558,
+    "direction_hit_pct": 52.46,
+    "p": 0.11580021836947574,
     "in_sample": {
      "n": 85,
      "hits": 37,
      "direction_hit_pct": 43.53
     },
     "out_of_sample": {
-     "n": 545,
+     "n": 544,
      "hits": 293,
-     "direction_hit_pct": 53.76
+     "direction_hit_pct": 53.86
     },
     "days": [
      {
@@ -25818,14 +25818,14 @@
   },
   "rules": {
    "every-morning-up": {
-    "n": 630,
-    "hits": 325,
-    "p": 0.22454436177982492
+    "n": 629,
+    "hits": 324,
+    "p": 0.23648326824178026
    },
    "bet-against-yesterday": {
-    "n": 630,
+    "n": 629,
     "hits": 330,
-    "p": 0.12395543654718558
+    "p": 0.11580021836947574
    },
    "follow-the-crowd": {
     "n": 85,
