@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:15:00+00:00",
+ "generated_at": "2026-12-06T07:58:56+00:00",
  "models": [
   "kronos",
   "timestral",
@@ -16048,7 +16048,7 @@
    "kind": "stock",
    "exchange": "XETR",
    "currency": "EUR",
-   "last_close": 267.67,
+   "last_close": 267.8,
    "last_date": "2026-12-04",
    "history": [
     [
@@ -16409,7 +16409,7 @@
     ],
     [
      "2026-12-04",
-     267.67
+     267.8
     ]
    ],
    "latest": {
@@ -16572,7 +16572,7 @@
       258.55,
       260.95,
       269.25,
-      267.67
+      267.8
      ],
      "kronos": [
       257.4,
@@ -18045,7 +18045,7 @@
    "kind": "stock",
    "exchange": "XMIL",
    "currency": "EUR",
-   "last_close": 39.81,
+   "last_close": 39.76,
    "last_date": "2026-12-04",
    "history": [
     [
@@ -18406,7 +18406,7 @@
     ],
     [
      "2026-12-04",
-     39.81
+     39.76
     ]
    ],
    "latest": {
@@ -18569,7 +18569,7 @@
       39.69,
       39.1,
       41.26,
-      39.81
+      39.76
      ],
      "kronos": [
       38.59,
@@ -20002,7 +20002,7 @@
     "live": {
      "kronos": {
       "n": 29,
-      "mape_pct": 6.36,
+      "mape_pct": 6.37,
       "direction_hit_pct": 44.83
      },
      "timestral": {
@@ -20042,7 +20042,7 @@
    "kind": "stock",
    "exchange": "XMIL",
    "currency": "EUR",
-   "last_close": 3.175,
+   "last_close": 3.174,
    "last_date": "2026-12-04",
    "history": [
     [
@@ -20403,7 +20403,7 @@
     ],
     [
      "2026-12-04",
-     3.175
+     3.174
     ]
    ],
    "latest": {
@@ -20566,7 +20566,7 @@
       3.441,
       3.408,
       3.202,
-      3.175
+      3.174
      ],
      "kronos": [
       3.558,
@@ -22039,7 +22039,7 @@
    "kind": "stock",
    "exchange": "XMIL",
    "currency": "EUR",
-   "last_close": 376.1,
+   "last_close": 375.4,
    "last_date": "2026-12-04",
    "history": [
     [
@@ -22400,7 +22400,7 @@
     ],
     [
      "2026-12-04",
-     376.1
+     375.4
     ]
    ],
    "latest": {
@@ -22563,7 +22563,7 @@
       365.3,
       369.8,
       367.8,
-      376.1
+      375.4
      ],
      "kronos": [
       371.78,
@@ -24740,19 +24740,19 @@
     "id": "every-morning-up",
     "wallet": "0x61234f998ff1a26aafe36125a4c204d30d9c8b33",
     "text": "Buys about 20 Up shares before the open every single market day, whatever NVDA did the day before (39 of 39 days).",
-    "n": 631,
+    "n": 630,
     "hits": 324,
-    "direction_hit_pct": 51.35,
-    "p": 0.2620950706460823,
+    "direction_hit_pct": 51.43,
+    "p": 0.24912446331914476,
     "in_sample": {
      "n": 90,
      "hits": 39,
      "direction_hit_pct": 43.33
     },
     "out_of_sample": {
-     "n": 541,
+     "n": 540,
      "hits": 285,
-     "direction_hit_pct": 52.68
+     "direction_hit_pct": 52.78
     },
     "days": [
      {
@@ -25121,19 +25121,19 @@
     "id": "bet-against-yesterday",
     "wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
     "text": "Sells Up after a day NVDA rose and buys Up after a day it fell (12 of 15 active days).",
-    "n": 631,
+    "n": 630,
     "hits": 330,
-    "direction_hit_pct": 52.3,
-    "p": 0.13248996719827727,
+    "direction_hit_pct": 52.38,
+    "p": 0.12395543654718558,
     "in_sample": {
      "n": 90,
      "hits": 38,
      "direction_hit_pct": 42.22
     },
     "out_of_sample": {
-     "n": 541,
+     "n": 540,
      "hits": 292,
-     "direction_hit_pct": 53.97
+     "direction_hit_pct": 54.07
     },
     "days": [
      {
@@ -25925,14 +25925,14 @@
   },
   "rules": {
    "every-morning-up": {
-    "n": 631,
+    "n": 630,
     "hits": 324,
-    "p": 0.2620950706460823
+    "p": 0.24912446331914476
    },
    "bet-against-yesterday": {
-    "n": 631,
+    "n": 630,
     "hits": 330,
-    "p": 0.13248996719827727
+    "p": 0.12395543654718558
    },
    "follow-the-crowd": {
     "n": 90,
