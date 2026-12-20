@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:37:59+00:00",
+ "generated_at": "2026-12-20T05:30:42+00:00",
  "models": [
   "kronos",
   "timestral",
@@ -16000,7 +16000,7 @@
    "kind": "stock",
    "exchange": "XETR",
    "currency": "EUR",
-   "last_close": 256.25,
+   "last_close": 255.75,
    "last_date": "2026-12-18",
    "history": [
     [
@@ -16361,7 +16361,7 @@
     ],
     [
      "2026-12-18",
-     256.25
+     255.75
     ]
    ],
    "latest": {
@@ -16524,7 +16524,7 @@
       252.0,
       245.55,
       254.65,
-      256.25
+      255.75
      ],
      "kronos": [
       257.11,
@@ -17967,7 +17967,7 @@
      },
      "naive": {
       "n": 38,
-      "mape_pct": 2.75,
+      "mape_pct": 2.76,
       "direction_hit_pct": 47.37
      }
     },
@@ -17997,7 +17997,7 @@
    "kind": "stock",
    "exchange": "XMIL",
    "currency": "EUR",
-   "last_close": 43.44,
+   "last_close": 43.4,
    "last_date": "2026-12-18",
    "history": [
     [
@@ -18358,7 +18358,7 @@
     ],
     [
      "2026-12-18",
-     43.44
+     43.4
     ]
    ],
    "latest": {
@@ -18521,7 +18521,7 @@
       37.38,
       39.72,
       42.86,
-      43.44
+      43.4
      ],
      "kronos": [
       37.25,
@@ -19994,7 +19994,7 @@
    "kind": "stock",
    "exchange": "XMIL",
    "currency": "EUR",
-   "last_close": 2.651,
+   "last_close": 2.697,
    "last_date": "2026-12-18",
    "history": [
     [
@@ -20355,7 +20355,7 @@
     ],
     [
      "2026-12-18",
-     2.651
+     2.697
     ]
    ],
    "latest": {
@@ -20518,7 +20518,7 @@
       2.838,
       2.582,
       2.632,
-      2.651
+      2.697
      ],
      "kronos": [
       3.064,
@@ -21951,17 +21951,17 @@
     "live": {
      "kronos": {
       "n": 38,
-      "mape_pct": 7.93,
+      "mape_pct": 7.92,
       "direction_hit_pct": 39.47
      },
      "timestral": {
       "n": 38,
-      "mape_pct": 6.05,
+      "mape_pct": 6.04,
       "direction_hit_pct": 63.16
      },
      "naive": {
       "n": 38,
-      "mape_pct": 6.34,
+      "mape_pct": 6.33,
       "direction_hit_pct": 26.32
      }
     },
@@ -21991,7 +21991,7 @@
    "kind": "stock",
    "exchange": "XMIL",
    "currency": "EUR",
-   "last_close": 370.7,
+   "last_close": 371.75,
    "last_date": "2026-12-18",
    "history": [
     [
@@ -22352,7 +22352,7 @@
     ],
     [
      "2026-12-18",
-     370.7
+     371.75
     ]
    ],
    "latest": {
@@ -22515,7 +22515,7 @@
       370.55,
       362.95,
       363.35,
-      370.7
+      371.75
      ],
      "kronos": [
       377.1,
@@ -24720,19 +24720,19 @@
     "id": "every-morning-up",
     "wallet": "0x61234f998ff1a26aafe36125a4c204d30d9c8b33",
     "text": "Buys about 20 Up shares before the open every single market day, whatever NVDA did the day before (39 of 39 days).",
-    "n": 625,
-    "hits": 319,
-    "direction_hit_pct": 51.04,
-    "p": 0.31563126139132275,
+    "n": 624,
+    "hits": 318,
+    "direction_hit_pct": 50.96,
+    "p": 0.3298581528749752,
     "in_sample": {
      "n": 94,
      "hits": 40,
      "direction_hit_pct": 42.55
     },
     "out_of_sample": {
-     "n": 531,
-     "hits": 279,
-     "direction_hit_pct": 52.54
+     "n": 530,
+     "hits": 278,
+     "direction_hit_pct": 52.45
     },
     "days": [
      {
@@ -25101,19 +25101,19 @@
     "id": "bet-against-yesterday",
     "wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
     "text": "Sells Up after a day NVDA rose and buys Up after a day it fell (12 of 15 active days).",
-    "n": 625,
+    "n": 624,
     "hits": 327,
-    "direction_hit_pct": 52.32,
-    "p": 0.1313488454650889,
+    "direction_hit_pct": 52.4,
+    "p": 0.1228244552991113,
     "in_sample": {
      "n": 94,
      "hits": 40,
      "direction_hit_pct": 42.55
     },
     "out_of_sample": {
-     "n": 531,
+     "n": 530,
      "hits": 287,
-     "direction_hit_pct": 54.05
+     "direction_hit_pct": 54.15
     },
     "days": [
      {
@@ -25905,14 +25905,14 @@
   },
   "rules": {
    "every-morning-up": {
-    "n": 625,
-    "hits": 319,
-    "p": 0.31563126139132275
+    "n": 624,
+    "hits": 318,
+    "p": 0.3298581528749752
    },
    "bet-against-yesterday": {
-    "n": 625,
+    "n": 624,
     "hits": 327,
-    "p": 0.1313488454650889
+    "p": 0.1228244552991113
    },
    "follow-the-crowd": {
     "n": 94,
