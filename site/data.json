@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:30:42+00:00",
+ "generated_at": "2026-12-21T06:03:05+00:00",
  "models": [
   "kronos",
   "timestral",
@@ -24720,19 +24720,19 @@
     "id": "every-morning-up",
     "wallet": "0x61234f998ff1a26aafe36125a4c204d30d9c8b33",
     "text": "Buys about 20 Up shares before the open every single market day, whatever NVDA did the day before (39 of 39 days).",
-    "n": 624,
+    "n": 623,
     "hits": 318,
-    "direction_hit_pct": 50.96,
-    "p": 0.3298581528749752,
+    "direction_hit_pct": 51.04,
+    "p": 0.31535766732432946,
     "in_sample": {
      "n": 94,
      "hits": 40,
      "direction_hit_pct": 42.55
     },
     "out_of_sample": {
-     "n": 530,
+     "n": 529,
      "hits": 278,
-     "direction_hit_pct": 52.45
+     "direction_hit_pct": 52.55
     },
     "days": [
      {
@@ -25101,19 +25101,19 @@
     "id": "bet-against-yesterday",
     "wallet": "0x38d812aff0b79f3bf5da2a477f780bcc163eea7c",
     "text": "Sells Up after a day NVDA rose and buys Up after a day it fell (12 of 15 active days).",
-    "n": 624,
-    "hits": 327,
-    "direction_hit_pct": 52.4,
-    "p": 0.1228244552991113,
+    "n": 623,
+    "hits": 326,
+    "direction_hit_pct": 52.33,
+    "p": 0.130966340778154,
     "in_sample": {
      "n": 94,
      "hits": 40,
      "direction_hit_pct": 42.55
     },
     "out_of_sample": {
-     "n": 530,
-     "hits": 287,
-     "direction_hit_pct": 54.15
+     "n": 529,
+     "hits": 286,
+     "direction_hit_pct": 54.06
     },
     "days": [
      {
@@ -25905,14 +25905,14 @@
   },
   "rules": {
    "every-morning-up": {
-    "n": 624,
+    "n": 623,
     "hits": 318,
-    "p": 0.3298581528749752
+    "p": 0.31535766732432946
    },
    "bet-against-yesterday": {
-    "n": 624,
-    "hits": 327,
-    "p": 0.1228244552991113
+    "n": 623,
+    "hits": 326,
+    "p": 0.130966340778154
    },
    "follow-the-crowd": {
     "n": 94,
